@@ -1,4 +1,5 @@
-![Header Image](https://user-images.githubusercontent.com/36126914/154766367-2c3d9c80-3cdc-4790-b15c-7eba5eee9fd2.gif)
+<!-- ![Header Image](https://user-images.githubusercontent.com/36126914/154766367-2c3d9c80-3cdc-4790-b15c-7eba5eee9fd2.gif) -->
+<img width="1920" height="1080" alt="fbc6f31bd3b84159470b973aca7e0f97" src="https://github.com/user-attachments/assets/0a0defa5-9b2d-4c5c-a525-77310b84a6c4" />
 
 # 💫 About Me:
 Hi 👋, I'm Abdallah Adaileh, a Full-Stack Web Developer and a graduate from Orange Coding Academy. I'm strongly enthusiastic about modern technologies and computer systems. With a solid background and proficiency in JavaScript, PHP, Laravel, and ReactJS, I have developed the ability to easily adapt to new technologies and challenges. My skills have allowed me to work on various projects at Orange Coding Academy and to further refine my capability to work effectively both independently and as part of a team. I look forward to applying my experience and soft skills to future web development opportunities.
