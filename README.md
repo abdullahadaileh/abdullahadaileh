@@ -13,7 +13,4 @@ Hi 👋, I'm Abdallah Adaileh, a Full-Stack Web Developer and a graduate from Or
 
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=abdullahadaileh&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
 
